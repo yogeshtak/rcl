@@ -1,0 +1,21 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-jose[cryptography]>=3.3.0
+python-dotenv>=1.0.0
+pydantic-settings>=2.0.0
+
+# LangGraph + LangChain
+langgraph==0.2.68
+langgraph-checkpoint-sqlite>=2.0,<3.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+
+# Data / SQL
+sqlalchemy>=2.0.0
+pandas>=2.0.0
+sqlparse>=0.5.0
+
+# Observability (optional - gracefully skipped if keys not provided)
+langfuse>=2.0.0
